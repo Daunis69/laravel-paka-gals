@@ -7,7 +7,7 @@ Rūpnīcas ražošanas uzskaites sistēma. Administrators pieslēdzas admin pane
 
 Dati caur API tiek padoti React priekšgalsistēmai: https://github.com/Daunis69/react-priek-gals
 
-> Skolas projekts, nav oficiāla KEO lapa.
+
 
 ## Prasības
 
