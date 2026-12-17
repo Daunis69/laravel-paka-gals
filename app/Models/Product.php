@@ -18,6 +18,8 @@ class Product extends Model
 
     public function getImageUrlAttribute()
     {
-        return $this->image ? asset('storage/' . $this->image) : null;
+        return $this->image
+            ? asset('storage/' . $this->image)
+            : asset('placeholder.png');
     }
 }

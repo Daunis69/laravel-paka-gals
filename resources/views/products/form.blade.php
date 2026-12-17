@@ -25,9 +25,7 @@
         <textarea name="description" rows="4">{{ old('description', $product->description) }}</textarea>
 
         <label>Attēls</label>
-        @if ($product->image)
-            <img src="{{ $product->image_url }}" alt="" height="80">
-        @endif
+        <img src="{{ $product->image_url }}" alt="" height="80">
         <input type="file" name="image" accept="image/*">
 
         <button>Saglabāt</button>

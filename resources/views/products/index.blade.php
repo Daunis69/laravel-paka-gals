@@ -15,9 +15,7 @@
         @foreach ($products as $product)
             <tr>
                 <td>
-                    @if ($product->image)
-                        <img src="{{ $product->image_url }}" alt="">
-                    @endif
+                    <img src="{{ $product->image_url }}" alt="">
                 </td>
                 <td>{{ $product->name }}</td>
                 <td>{{ $product->type }}</td>
